@@ -54,7 +54,7 @@ export class Narr {
       merged.forEach(([a, z], k) => {
         const start = b.chars[a] + this.off;
         const next = k + 1 < merged.length ? b.chars[merged[k + 1][0]] + this.off : b.end + this.off + 0.15;
-        out.push({ text: txt.slice(a, z).trim().replace(/[，。；：、]/g, "　"), start: start - 0.05, end: next - 0.04 });   // 字幕里不留标点，用全角空格隔开
+        out.push({ text: txt.slice(a, z).trim().replace(/[「」『』“”]/g, "").replace(/[，。；：、]/g, "　"), start: start - 0.05, end: next - 0.04 });   // 字幕里不留标点，用全角空格隔开
       });
     }
     return out;
