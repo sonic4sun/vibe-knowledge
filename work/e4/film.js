@@ -21,8 +21,8 @@ const E = episode({ n: 4, title: "唐朝人買房要幾台牛車載錢", shots: 
     { stamp: "約 4 公斤", at: "B04@換成", x: 600, y: 660, size: 100 } ] },
   { beats: ["B05"], scene: "coins", pan: [60, 0], dim: 0.3, items: [
     { kw: "一貫 ＝ 一千文", at: "B05.guan", y: 200, size: 90 },
-    { counter: { label: "一千貫錢的重量", suffix: " 公斤", y: 440, size: 180 }, keys: [["B05.guan+0.8", 4], ["B05.ton", 4000]] },
-    { stamp: "四噸", at: "B05@四噸", y: 680, size: 130 } ] },
+    { counter: { label: "一千貫錢的重量", suffix: " 公斤", y: 370, size: 170 }, keys: [["B05.guan+0.8", 4], ["B05.ton", 4000]] },
+    { stamp: "四噸", at: "B05@四噸", y: 690, size: 110 } ] },
   { beats: ["B06"], scene: "coins", dim: 0.5, items: [
     { counter: { label: "腰纏十萬貫（用唐朝的錢算）", suffix: " 噸", y: 300, size: 200 }, keys: [["B06.calc-0.5", 0], ["B06.calc+0.4", 400]] },
     { kw: "≈ 幾十頭大象", at: "B06.elephant", y: 580, size: 96, color: A2 },

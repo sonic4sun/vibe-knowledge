@@ -30,19 +30,19 @@ const E = episode({ n: 2, title: "古人上完廁所用什麼擦", shots: [
   { beats: ["B08"], scene: "crowd", dim: 0.4, items: [
     { kw: "唐朝 · 用紙擦", at: "B08.tang", y: 300, size: 110 },
     { kw: "紙不便宜 → 廁籌照用", at: "B08@紙不", y: 520, size: 70, color: A2 } ] },
-  { beats: ["B09"], scene: "hall", dim: 0.35, foot: "《史記·外戚世家》：「上起更衣，子夫侍尚衣軒中，得幸」", items: [
+  { beats: ["B09"], scene: "hall", dim: 0.55, foot: "《史記·外戚世家》：「上起更衣，子夫侍尚衣軒中，得幸」", items: [
     { kw: "更衣", sub: "＝ 上廁所（文雅版）", at: "B09.gengyi", y: 240, size: 150, color: A2 },
     { kw: "衛子夫", at: "B09@衛子夫", x: 620, y: 560, size: 90 },
     { stamp: "後來當上皇后", at: "B09.queen", x: 1300, y: 560, size: 80 } ] },
-  { beats: ["B10"], scene: "hall", pan: [60, 0], dim: 0.4, foot: "《世說新語·汰侈》：「石崇廁常有十餘婢侍列……又與新衣著令出」", items: [
+  { beats: ["B10"], scene: "hall", pan: [60, 0], dim: 0.55, foot: "《世說新語·汰侈》：「石崇廁常有十餘婢侍列……又與新衣著令出」", items: [
     { kw: "石崇的廁所", sub: "西晉首富", at: "B10+0.2", y: 200, size: 100 },
     { counter: { label: "站在廁所裡的婢女", suffix: "+ 人", x: 620, y: 520, size: 160 }, keys: [["B10.shi", 0], ["B10.shi+1", 10]] },
     { stamp: "換新衣出來", at: "B10.guest", x: 1300, y: 520, size: 90 },
     { kw: "只有王敦，一臉驕傲", at: "B10.wd", y: 760, size: 60, color: A2 } ] },
-  { beats: ["B11"], scene: "hall", dim: 0.45, foot: "《世說新語·汰侈》注引《語林》：劉寔詣石崇", items: [
+  { beats: ["B11"], scene: "hall", dim: 0.55, foot: "《世說新語·汰侈》注引《語林》：劉寔詣石崇", items: [
     { kw: "劉寔", at: "B11.liu", x: 620, y: 260, size: 120 },
     { stamp: "走錯臥室？", at: "B11.bed", y: 520, size: 120 } ] },
-  { beats: ["B12"], scene: "hall", pan: [-60, 0], dim: 0.4, foot: "《世說新語·紕漏》：「見漆箱盛乾棗，本以塞鼻，王謂廁上亦下果，食遂至盡」", items: [
+  { beats: ["B12"], scene: "hall", pan: [-60, 0], dim: 0.55, foot: "《世說新語·紕漏》：「見漆箱盛乾棗，本以塞鼻，王謂廁上亦下果，食遂至盡」", items: [
     { kw: "同一個王敦", at: "B12+0.2", y: 220, size: 100, color: A2 },
     { kw: "乾棗 ＝ 塞鼻子的", at: "B12@乾棗", y: 430, size: 80 },
     { stamp: "全部吃光", at: "B12.ate", y: 640, size: 120 } ] },
