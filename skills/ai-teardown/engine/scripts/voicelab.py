@@ -72,13 +72,16 @@ def config():
 _GATE = threading.Lock()
 _LAST = [0.0]
 MIN_GAP = 0.5  # 兩次請求開始之間至少隔幾秒，別一次把 Fish 打爆
+# Gemini 的聲音（voice_… / voicekey_…）在 Tier 1 每分鐘只能 10 次：每次至少隔 6.5 秒
+GEMINI_GAP = float(os.environ.get("VOICELAB_GEMINI_GAP", 6.5))
+RETRY_IN = re.compile(r"retry in (\d+(?:\.\d+)?)\s*s", re.I)
 
 
-def _curl(args, tries=6):
+def _curl(args, tries=6, gap=MIN_GAP):
     last = ""
     for k in range(tries):
         with _GATE:
-            wait = _LAST[0] + MIN_GAP - time.time()
+            wait = _LAST[0] + gap - time.time()
             if wait > 0:
                 time.sleep(wait)
             _LAST[0] = time.time()
@@ -98,7 +101,8 @@ def _curl(args, tries=6):
             last += "（額度不足：Fish 或 Gemini 的 API 要儲值）"
         if code in ("400", "401", "402", "403", "404"):  # 設定錯了或沒額度，重試也沒用
             break
-        wait = min(60, 5 * (k + 1)) if code == "429" else 2 * (k + 1)
+        hint = RETRY_IN.search(last)
+        wait = (float(hint.group(1)) + 2 if hint else min(60, 5 * (k + 1))) if code == "429" else 2 * (k + 1)
         print(f"  {wait}s 後重試 {k + 1}：{last}", file=sys.stderr)
         time.sleep(wait)
     raise RuntimeError(f"聲音實驗室呼叫失敗：{last}")
@@ -121,8 +125,10 @@ def tts(text, vcfg, mood=None):
         json.dump(body, tf, ensure_ascii=False)
         req = tf.name
     try:
+        gemini = ref.startswith(("voice_", "voicekey_"))
         return _curl(["-X", "POST", f"{url}/api/studio/tts", "-H", f"x-studio-key: {key}",
-                      "-H", "Content-Type: application/json", "--data-binary", f"@{req}"])
+                      "-H", "Content-Type: application/json", "--data-binary", f"@{req}"],
+                     tries=12 if gemini else 6, gap=GEMINI_GAP if gemini else MIN_GAP)
     finally:
         os.unlink(req)
 
