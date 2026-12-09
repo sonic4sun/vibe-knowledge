@@ -64,7 +64,7 @@ const E = episode({ n: 5, title: "唐朝人出遠門要先辦簽證", shots: [
   { beats: ["B16"], scene: "road", dim: 0.45, items: [
     { kw: "護照 ＋ 機票", at: "B16+0.2", y: 300, size: 110 },
     { stamp: "先拿過所", at: "B16.now+0.6", y: 560, size: 120 } ] },
-  { beats: ["B17"], scene: "inn", dim: 0.5, items: [
+  { beats: ["B17"], scene: "inn", dim: 0.62, items: [
     { ask: "如果你是李昌，你會撕掉通緝令嗎？", tag: "留言告訴我", at: "B17.ask" },
     { kw: "下期：囊螢夜讀要抓幾隻螢火蟲？", at: "B17@下一期", y: 760, size: 50, color: A2 } ] },
 ] });

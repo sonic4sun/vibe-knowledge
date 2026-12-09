@@ -51,7 +51,7 @@ const E = episode({ n: 6, title: "囊螢夜讀要抓幾隻螢火蟲", shots: [
     { kw: "一盞快熄的小油燈", at: "B13.du", x: 560, y: 480, size: 76, color: A2 } ] },
   { beats: ["B14"], scene: "firefly", dim: 0.25, items: [
     { kw: "囊螢 · 映雪 · 鑿壁偷光", at: "B14+0.2", y: 260, size: 80 },
-    { stamp: "沒有光，也要讀", at: "B14.point+1", y: 520, size: 110 } ] },
+    { stamp: "沒有光也要讀", at: "B14.point+1", y: 520, size: 96 } ] },
   { beats: ["B15"], scene: "study", dim: 0.45, items: [
     { kw: "一按開關就有燈", at: "B15+0.3", y: 280, size: 96 },
     { stamp: "光多到熬夜", at: "B15.now+1.2", y: 540, size: 110 } ] },
