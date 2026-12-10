@@ -18,6 +18,7 @@ import asyncio
 import json
 import re
 import subprocess
+import time
 import sys
 from pathlib import Path
 
@@ -120,7 +121,15 @@ def main():
         clean, cue_pos = strip_cues(b["narration"])
         tts_text, back = apply_lexicon(clean, lexicon)
         mp3 = out / "audio" / f"{b['id']}.mp3"
-        audio, words = asyncio.run(synth(tts_text, voice["id"], voice.get("rate", "-10%")))
+        for k in range(12):  # 微軟免費服務偶爾回 NoAudioReceived：等一下再試
+            try:
+                audio, words = asyncio.run(synth(tts_text, voice["id"], voice.get("rate", "-10%")))
+                break
+            except Exception as e:  # noqa: BLE001
+                print(f"  {b['id']} 第 {k + 1} 次失敗：{type(e).__name__}，{3 + k * 3} 秒後重試", file=sys.stderr)
+                time.sleep(3 + k * 3)
+        else:
+            raise RuntimeError(f"{b['id']} edge-tts 連續失敗")
         mp3.write_bytes(audio)
         dur = probe_duration(mp3)
         locate(words, tts_text, back)
