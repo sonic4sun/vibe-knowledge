@@ -1,0 +1,64 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "NotoSC"; src: url(../cine/fonts/NotoSansSC-VF.ttf); font-weight: 100 900; }
+@font-face { font-family: "CG"; src: url(fonts/cg-normal-600.ttf); font-weight: 600; }
+@font-face { font-family: "CG"; src: url(fonts/cg-normal-700.ttf); font-weight: 700; }
+@font-face { font-family: "CG"; src: url(fonts/cg-italic-600.ttf); font-weight: 600; font-style: italic; }
+html, body { margin: 0; background: #140d0b; }
+#p { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #140d0b; }
+.L { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; }
+.L svg { width: 100%; height: 100%; }
+.shade { position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgba(14,9,7,0.92) 0%, rgba(14,9,7,0.78) 38%, rgba(14,9,7,0.15) 70%, rgba(14,9,7,0.05) 100%),
+    radial-gradient(ellipse at 60% 45%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.55) 100%); }
+.box { position: absolute; left: 132px; top: 0; height: 1080px; width: 1120px; display: flex; flex-direction: column; justify-content: center; }
+.series { font-family: NotoSC; font-weight: 700; font-size: 44px; letter-spacing: 12px; color: #f3e6cc; }
+.seriesEn { font-variant-numeric: lining-nums; font-family: CG; font-weight: 700; font-size: 30px; letter-spacing: 7px; color: #e2b45a; margin-top: 8px; }
+.rule { width: 140px; height: 3px; background: #d9472b; margin: 44px 0 40px; }
+.ep { font-family: NotoSC; font-weight: 500; font-size: 30px; letter-spacing: 6px; color: #a8977c; }
+.ep b { font-variant-numeric: lining-nums; font-family: CG; font-weight: 700; letter-spacing: 4px; color: #a8977c; font-size: 30px; }
+.title { font-family: NotoSC; font-weight: 900; font-size: 116px; line-height: 1.14; letter-spacing: 6px; color: #f3e6cc; margin-top: 22px; white-space: pre-line;
+  text-shadow: 0 6px 30px rgba(0,0,0,0.6); }
+.titleEn { font-family: CG; font-style: italic; font-weight: 600; font-size: 60px; line-height: 1.12; color: #e9d3a6; margin-top: 30px; max-width: 1100px; white-space: pre-line; }
+.seal { position: absolute; right: 150px; bottom: 120px; width: 230px; height: 230px; transform: rotate(-6deg);
+  background: #b8321f; border-radius: 22px; box-shadow: 0 20px 60px rgba(0,0,0,0.55), inset 0 0 0 10px #b8321f, inset 0 0 0 14px rgba(246,231,208,0.85);
+  display: grid; place-items: center; }
+.seal span { font-family: NotoSC; font-weight: 900; color: #f6e7d0; font-size: 92px; line-height: 1.0; writing-mode: vertical-rl; letter-spacing: 6px; }
+.tag { position: absolute; right: 150px; bottom: 380px; font-family: CG; font-weight: 600; font-style: italic; font-size: 34px; color: #e2b45a; text-align: right; transform: rotate(-6deg); }
+</style></head>
+<body><div id="p"><div id="bg"></div><div class="shade"></div>
+<div class="box">
+  <div class="series">如果你活在古代</div>
+  <div class="seriesEn">IF YOU LIVED IN ANCIENT CHINA</div>
+  <div class="rule"></div>
+  <div class="ep" id="ep"></div>
+  <div class="title" id="t"></div>
+  <div class="titleEn" id="te"></div>
+</div>
+<div class="seal"><span id="seal"></span></div>
+</div>
+<script type="module">
+import { SCENES } from "../shared/tang.js";
+const EPS = {
+  1: { scene: "bath",    zh: "古人多久\n洗一次澡",       en: "How Often Did\nthe Ancients Bathe?",            seal: "休沐", sealEn: "" },
+  2: { scene: "privy",   zh: "古人上完廁所\n用什麼擦",   en: "What Did the Ancients\nWipe With?",              seal: "廁籌" },
+  3: { scene: "gate",    zh: "唐朝晚上出門\n會被打",     en: "Out After Dark in the Tang?\nExpect a Beating",  seal: "犯夜" },
+  4: { scene: "coins",   zh: "唐朝人買房\n要幾台牛車載錢", en: "How Many Oxcarts of Cash\nto Buy a House?",   seal: "飛錢" },
+  5: { scene: "road",    zh: "唐朝人出遠門\n要先辦簽證", en: "A Visa Just to Leave Town\nin Tang China",       seal: "過所" },
+  6: { scene: "firefly", zh: "囊螢夜讀\n要抓幾隻螢火蟲", en: "How Many Fireflies\nDoes It Take to Read?",      seal: "囊螢" },
+  7: { scene: "mirror",  zh: "古代的鏡子\n要請人來磨",   en: "When Your Mirror\nNeeded a Polisher",            seal: "磨鏡" },
+};
+const NUM = ["", "一", "二", "三", "四", "五", "六", "七"];
+const ep = +new URLSearchParams(location.search).get("ep") || 1, E = EPS[ep];
+const bg = document.getElementById("bg");
+for (const L of SCENES[E.scene]()) { const d = document.createElement("div"); d.className = "L"; d.innerHTML = L.svg || ""; if (L.src) d.style.background = `url(${L.src}) center/cover`; bg.appendChild(d); }
+document.getElementById("ep").innerHTML = `第${NUM[ep]}期　<b>EPISODE ${ep}</b>`;
+document.getElementById("t").textContent = E.zh;
+document.getElementById("te").textContent = E.en;
+document.getElementById("seal").textContent = E.seal;
+await document.fonts.ready;
+window.__ready = true;
+</script>
+</body></html>
