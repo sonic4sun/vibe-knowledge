@@ -1,14 +1,14 @@
 1
-00:00:03,360 --> 00:00:04,749
+00:00:03,360 --> 00:00:04,734
 The ancients had a get-rich dream:
 
 2
-00:00:04,769 --> 00:00:06,903
+00:00:04,754 --> 00:00:06,867
 "A hundred thousand strings
 of cash around my waist,
 
 3
-00:00:06,923 --> 00:00:08,270
+00:00:06,887 --> 00:00:08,220
 riding a crane down to Yangzhou."
 
 4
@@ -55,17 +55,17 @@ Episode Four.
 Let's start with one coin.
 
 14
-00:00:32,080 --> 00:00:36,210
+00:00:32,080 --> 00:00:35,750
 In 621 AD, the Tang founder
 issued the Kaiyuan Tongbao coin.
 
 15
-00:00:36,220 --> 00:00:40,138
+00:00:35,760 --> 00:00:39,950
 The Old Book of Tang spells it out:
 ten coins weigh one liang;
 
 16
-00:00:40,158 --> 00:00:42,870
+00:00:39,970 --> 00:00:42,870
 a thousand coins weigh six jin,
 four liang.
 
@@ -112,16 +112,16 @@ The crane would probably
 just leave without you.
 
 26
-00:01:06,520 --> 00:01:09,110
+00:01:06,520 --> 00:01:08,830
 So what could all that
 heavy money actually buy?
 
 27
-00:01:09,120 --> 00:01:11,800
+00:01:08,840 --> 00:01:11,664
 The Tongdian records that in 725 AD,
 
 28
-00:01:11,820 --> 00:01:14,350
+00:01:11,684 --> 00:01:14,350
 a dou of rice cost thirteen coins.
 
 29
@@ -171,21 +171,21 @@ An old man burns a cartload of charcoal
 and hauls it into Chang'an.
 
 39
-00:01:42,380 --> 00:01:45,111
+00:01:42,380 --> 00:01:44,789
 Then palace men show up
 and take the entire cart.
 
 40
-00:01:45,131 --> 00:01:46,290
+00:01:44,809 --> 00:01:45,830
 And what do they pay?
 
 41
-00:01:46,300 --> 00:01:48,677
+00:01:45,840 --> 00:01:48,222
 "Half a bolt of red gauze
 and a length of silk,
 
 42
-00:01:48,697 --> 00:01:51,330
+00:01:48,242 --> 00:01:50,880
 tied to the ox's head as
 the price of the charcoal."
 
@@ -263,69 +263,65 @@ The court regretted it and decided
 to run flying money itself —
 
 59
-00:02:29,015 --> 00:02:32,080
-with a bonus: an extra hundred
-coins for every thousand exchanged.
+00:02:29,015 --> 00:02:32,650
+with a bonus: an extra hundred coins for
+every thousand exchanged. The result?
 
 60
-00:02:32,090 --> 00:02:33,060
-The result?
-
-61
-00:02:33,070 --> 00:02:34,759
+00:02:32,660 --> 00:02:34,452
 The New Book of Tang gives it one line:
 
-62
-00:02:34,779 --> 00:02:36,030
+61
+00:02:34,472 --> 00:02:35,800
 "Not a single merchant came."
 
-63
+62
 00:02:36,040 --> 00:02:37,140
 Not one.
 
-64
+63
 00:02:37,380 --> 00:02:40,047
 The idea of flying money grew all
 the way into the Song dynasty,
 
-65
+64
 00:02:40,067 --> 00:02:40,970
 becoming the "jiaozi".
 
-66
+65
 00:02:40,980 --> 00:02:43,930
 It's considered one of the
 world's earliest paper currencies.
 
-67
+66
 00:02:44,110 --> 00:02:47,539
 From four-kilo strings of copper,
 to a sheet of paper,
 
-68
+67
 00:02:47,559 --> 00:02:49,200
 to one scan of your phone.
 
-69
+68
 00:02:49,210 --> 00:02:52,270
 Four tonnes of money is now
 just a number on a screen.
 
-70
+69
 00:02:52,450 --> 00:02:55,556
 Last question: if you were offered
 a hundred thousand strings of cash,
 
-71
+70
 00:02:55,576 --> 00:02:57,700
 but had to carry it yourself,
 would you take it?
 
-72
+71
 00:02:57,710 --> 00:02:59,040
 Tell me in the comments.
 
-73
+72
 00:02:59,050 --> 00:03:02,910
 Next time: before a long trip,
 Tang travelers needed a "visa".

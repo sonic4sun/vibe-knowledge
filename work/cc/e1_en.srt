@@ -125,16 +125,16 @@ Of course, some people
 never had to haul water.
 
 29
-00:01:07,530 --> 00:01:08,778
+00:01:07,530 --> 00:01:08,687
 Bai Juyi wrote of Consort Yang:
 
 30
-00:01:08,798 --> 00:01:11,274
+00:01:08,707 --> 00:01:11,003
 "In spring's chill,
 bathed by imperial grace at Huaqing Pool,
 
 31
-00:01:11,294 --> 00:01:13,360
+00:01:11,023 --> 00:01:12,940
 the smooth hot spring
 washing her skin like cream."
 
@@ -148,17 +148,17 @@ Ordinary folk? One basin of
 hot water at home was luxury.
 
 34
-00:01:18,510 --> 00:01:21,940
+00:01:18,510 --> 00:01:21,880
 So heating bathwater was
 an act of filial love.
 
 35
-00:01:21,950 --> 00:01:25,180
+00:01:21,890 --> 00:01:25,159
 The Book of Rites says children
 should heat water every five days
 
 36
-00:01:25,200 --> 00:01:26,880
+00:01:25,179 --> 00:01:26,880
 and invite their parents to bathe.
 
 37
@@ -171,16 +171,16 @@ heater for your parents
 makes you a good child.
 
 39
-00:01:30,120 --> 00:01:32,150
+00:01:30,120 --> 00:01:31,830
 There was a Han official named Shi Jian.
 
 40
-00:01:32,160 --> 00:01:35,083
+00:01:31,840 --> 00:01:34,990
 The Records of the Grand Historian says
 that on every five-day washing day,
 
 41
-00:01:35,103 --> 00:01:36,300
+00:01:35,010 --> 00:01:36,300
 he went home to see his father.
 
 42
@@ -270,7 +270,7 @@ ancient body wash.
 Problem was, it looked a lot like food.
 
 61
-00:02:24,830 --> 00:02:27,890
+00:02:24,760 --> 00:02:27,890
 A New Account of Tales of the World
 tells of a man named Wang Dun.
 
@@ -299,17 +299,17 @@ The maids all covered
 their mouths, laughing.
 
 67
-00:02:40,130 --> 00:02:43,450
+00:02:40,130 --> 00:02:43,040
 By the Song dynasty,
 cities had paid public bathhouses.
 
 68
-00:02:43,460 --> 00:02:45,916
+00:02:43,050 --> 00:02:45,727
 According to Dream of Former Glories,
 the people of Hangzhou
 
 69
-00:02:45,936 --> 00:02:48,020
+00:02:45,747 --> 00:02:48,020
 called bathhouse owners
 the "fragrant water trade".
 
